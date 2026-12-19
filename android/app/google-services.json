@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "981882576519",
+    "project_id": "pantry-pal-efdbd",
+    "storage_bucket": "pantry-pal-efdbd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981882576519:android:a17c7b1eeba3861b25a222",
+        "android_client_info": {
+          "package_name": "com.exam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "981882576519-0id7pvj7rh4pthcoric7sq4df9afefsn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzkQsA7ozaDAEPxYqF9ou5wJlTLPvsUjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "981882576519-0id7pvj7rh4pthcoric7sq4df9afefsn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981882576519:android:7fc1d73f5e55176925a222",
+        "android_client_info": {
+          "package_name": "com.example.pantry_pal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "981882576519-0id7pvj7rh4pthcoric7sq4df9afefsn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzkQsA7ozaDAEPxYqF9ou5wJlTLPvsUjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "981882576519-0id7pvj7rh4pthcoric7sq4df9afefsn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
